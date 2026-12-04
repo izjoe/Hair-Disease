@@ -1,8 +1,13 @@
 import argparse
 import csv
 import math
+import os
 from functools import lru_cache
 from pathlib import Path
+
+ZERO_GPU = os.getenv("SPACES_ZERO_GPU") == "1"
+if ZERO_GPU:
+    import spaces
 
 import gradio as gr
 import numpy as np
@@ -62,7 +67,7 @@ def classify(image, model, layer, transform):
     hook = layer.register_forward_hook(lambda _layer, _args, output: captured.append(output))
     try:
         with torch.enable_grad():
-            batch = transform(image).unsqueeze(0).requires_grad_(True)
+            batch = transform(image).unsqueeze(0).to(next(model.parameters()).device).requires_grad_(True)
             logits = model(batch)
             index = logits.argmax(dim=1).item()
             activation = captured[0]
@@ -74,7 +79,7 @@ def classify(image, model, layer, transform):
             cam = (cam - cam.min()) / scale if scale > 0 else torch.zeros_like(cam)
     finally:
         hook.remove()
-    return logits[0].detach().softmax(0).tolist(), cam.numpy()
+    return logits[0].detach().softmax(0).tolist(), cam.cpu().numpy()
 
 
 def overlay(image, cam, transform):
@@ -119,6 +124,15 @@ def build_demo(checkpoint_dir):
         default=None,
     )
 
+    gpu_models = {}
+    if ZERO_GPU:
+        for name in available:
+            slug = ARCHITECTURES[name][-1]
+            path = checkpoint_dir / slug / "checkpoint.pt"
+            model_bundle = load_checkpoint(name, path, path.stat().st_mtime_ns)
+            model_bundle[0].to("cuda")
+            gpu_models[name] = model_bundle
+
     def predict(upload, name):
         if upload is None:
             return None, None, None, "Hãy tải lên một ảnh."
@@ -129,7 +143,8 @@ def build_demo(checkpoint_dir):
         if not path.is_file():
             return None, None, None, f"Thiếu checkpoint cho {name}. Cần đặt tệp tại {path}."
         try:
-            model, classes, layer, transform = load_checkpoint(name, path, path.stat().st_mtime_ns)
+            bundle = gpu_models[name] if ZERO_GPU else load_checkpoint(name, path, path.stat().st_mtime_ns)
+            model, classes, layer, transform = bundle
         except (RuntimeError, OSError, KeyError, ValueError) as error:
             return None, None, None, f"Checkpoint không tương thích với {name}: {error}"
         image = ImageOps.exif_transpose(upload).convert("RGB")
@@ -140,6 +155,9 @@ def build_demo(checkpoint_dir):
         return analyzed, heatmap, dict(zip(classes, scores)), (
             f"Đầu vào mô hình {size} × {size}. Màu đỏ và khung vàng biểu thị vùng chú ý Grad-CAM."
         )
+
+    if ZERO_GPU:
+        predict = spaces.GPU(duration=30)(predict)
 
     with gr.Blocks(title="Phân tích ảnh da đầu") as demo:
         gr.Markdown("# Phân tích ảnh da đầu\nDemo nghiên cứu phân loại ảnh và giải thích dự đoán.")
