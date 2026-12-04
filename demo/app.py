@@ -1,4 +1,6 @@
 import argparse
+import csv
+import math
 from functools import lru_cache
 from pathlib import Path
 
@@ -13,6 +15,14 @@ from torchvision.transforms import functional as TF
 
 
 ARCHITECTURES = {
+    "EfficientNet-B2": (
+        models.efficientnet_b2, models.EfficientNet_B2_Weights.IMAGENET1K_V1,
+        "classifier.1", "features.8", "efficientnet_b2",
+    ),
+    "ResNet152": (
+        models.resnet152, models.ResNet152_Weights.IMAGENET1K_V2,
+        "fc", "layer4", "resnet152",
+    ),
     "Inception V3": (
         models.inception_v3, models.Inception_V3_Weights.IMAGENET1K_V1,
         "fc", "Mixed_7c", "inception_v3",
@@ -36,8 +46,10 @@ def load_checkpoint(name, path, modified):
     classes = checkpoint["classes"]
     options = {"aux_logits": False, "init_weights": False} if name == "Inception V3" else {}
     model = build(weights=None, **options)
-    head = getattr(model, head_name)
-    setattr(model, head_name, nn.Linear(head.in_features, len(classes)))
+    parent_path, _, attribute = head_name.rpartition(".")
+    parent = model.get_submodule(parent_path)
+    head = getattr(parent, attribute)
+    setattr(parent, attribute, nn.Linear(head.in_features, len(classes)))
     model.load_state_dict(checkpoint["model"], strict=True)
     if name == "Inception V3":
         # The pretrained torchvision constructor enables this during training.
@@ -86,9 +98,32 @@ def overlay(image, cam, transform):
 
 
 def build_demo(checkpoint_dir):
+    available = [
+        name for name, (*_, slug) in ARCHITECTURES.items()
+        if (checkpoint_dir / slug / "checkpoint.pt").is_file()
+    ]
+    validation = {}
+    comparison_path = checkpoint_dir / "comparison.csv"
+    if comparison_path.is_file():
+        with comparison_path.open(newline="") as comparison:
+            for row in csv.DictReader(comparison):
+                try:
+                    score = float(row["validation_macro_f1"])
+                    if math.isfinite(score):
+                        validation[row["model"]] = score
+                except (KeyError, TypeError, ValueError):
+                    continue
+    default = max(
+        available,
+        key=lambda name: (validation.get(ARCHITECTURES[name][-1], -1), name == "ResNet50"),
+        default=None,
+    )
+
     def predict(upload, name):
         if upload is None:
             return None, None, None, "Hãy tải lên một ảnh."
+        if name not in available:
+            return None, None, None, "Chưa có checkpoint để phân loại."
         slug = ARCHITECTURES[name][-1]
         path = checkpoint_dir / slug / "checkpoint.pt"
         if not path.is_file():
@@ -111,7 +146,7 @@ def build_demo(checkpoint_dir):
         with gr.Row():
             with gr.Column():
                 upload = gr.Image(type="pil", sources=["upload"], label="Ảnh tải lên")
-                name = gr.Dropdown(list(ARCHITECTURES), value="ResNet50", label="Mô hình")
+                name = gr.Dropdown(available, value=default, label="Mô hình")
                 submit = gr.Button("Phân tích ảnh", variant="primary")
             with gr.Column():
                 scores = gr.Label(num_top_classes=3, label="Ba lớp có điểm cao nhất")

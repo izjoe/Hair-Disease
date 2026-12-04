@@ -52,3 +52,12 @@ app["build_demo"](checkpoints).launch(share=True, inline=False)
 | ResNet50 | 0.644050 | 0.687500 | 0.597525 |
 
 Tham khảo Scalp Checker của [Ha, Go và Choi](https://doi.org/10.3390/app14051734). Tập dữ liệu hiện tại có nhãn cấp ảnh. Độ chính xác của khung Grad-CAM cần được đánh giá riêng trên ảnh gán nhãn vị trí tổn thương.
+
+## Thử nghiệm bổ sung
+
+EfficientNet-B2 là ứng viên gọn hơn trong họ EfficientNet đã được nghiên cứu cho phân loại bệnh tóc và da đầu. ResNet152 đối chiếu với ResNet50 trên cùng tập dữ liệu. Hai ứng viên dùng cùng manifest, số epoch và quy tắc chọn checkpoint. Gradio chỉ liệt kê mô hình có checkpoint và ưu tiên macro-F1 validation trong bảng kết quả.
+
+- [Nghiên cứu CNN, ResNet và EfficientNet cho bệnh tóc](https://ieeexplore.ieee.org/abstract/document/11241293)
+- [Nghiên cứu ResNet152 cho bệnh tóc và da đầu](https://doi.org/10.6025/jdim/2025/23/2/99-111)
+
+Đánh giá ngoài cần ảnh da đầu có nhãn đối chiếu và loại trừ ảnh hoặc ca đã xuất hiện trong bộ 474 ảnh. SCIN có thể dùng để sàng lọc ca phù hợp, sau khi đối chiếu vị trí da đầu và nhãn từng ca.
