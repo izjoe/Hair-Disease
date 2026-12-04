@@ -1,0 +1,16 @@
+Model,Preprocessing,Seed,Epochs (p1/p2),Macro-F1 validation,Accuracy test (95% CI),Macro-F1 test (95% CI),row_type,run
+VGG16 run 1,pad,42,5/2,46.1,43.8 (29.2–58.3),40.6 (21.7–50.9),run,vgg16_originals801010_seed42_20261203_124537
+VGG16 run 2,pad,42,19/9,43.1,47.9 (33.3–62.5),44.1 (25.9–53.2),run,vgg16_orig_long_pad_seed42_20261203_133142
+VGG16 run 2,pad,1,18/9,51.6,62.5 (47.9–75.0),49.5 (33.8–59.2),run,vgg16_orig_long_pad_seed1_20261203_133142
+VGG16 run 2,pad,2,31/13,42.7,54.2 (39.6–68.8),49.7 (30.1–60.4),run,vgg16_orig_long_pad_seed2_20261203_133142
+VGG16 run 2,stretch,42,11/11,48.6,64.6 (50.0–77.1),46.1 (31.8–54.6),run,vgg16_orig_long_stretch_seed42_20261203_133142
+VGG16 run 2,stretch,1,11/9,45.5,60.4 (45.8–73.0),49.3 (32.8–59.0),run,vgg16_orig_long_stretch_seed1_20261203_133142
+VGG16 run 2,stretch,2,15/10,39.8,62.5 (47.9–77.1),52.2 (36.0–61.2),run,vgg16_orig_long_stretch_seed2_20261203_133142
+VGG16 run 3 (final),stretch,3,31/11,43.6,68.8 (54.2–81.2),59.2 (40.4–69.1),run,vgg16_orig_final_stretch_seed3_20261204_222714
+VGG16 run 3 (final),stretch,4,10/12,40.0,62.5 (47.9–75.0),41.3 (29.4–48.3),run,vgg16_orig_final_stretch_seed4_20261204_222714
+VGG16 run 3 (final),stretch,5,17/13,45.7,56.2 (41.7–70.8),38.6 (26.1–46.7),run,vgg16_orig_final_stretch_seed5_20261204_222714
+VGG16 run 3 (final),stretch,6,12/13,49.6,68.8 (56.2–81.2),51.8 (35.7–62.3),run,vgg16_orig_final_stretch_seed6_20261204_222714
+VGG16 run 3 (final),stretch,7,15/10,34.6,60.4 (45.8–72.9),37.3 (25.5–45.1),run,vgg16_orig_final_stretch_seed7_20261204_222714
+VGG16,"stretch, 8 seeds (42, 1, 2, 3, 4, 5, 6, 7)",n=8,15.2/11.1,43.4 ± 5.0,63.0 ± 4.3,47.0 ± 7.6,summary (mean ± SD),
+VGG16,"pad, 3 seeds (42, 1, 2)",n=3,22.7/10.3,45.8 ± 5.1,54.9 ± 7.3,47.8 ± 3.2,summary (mean ± SD),
+VGG16,"run 1 (pad, seed 42, 5+2 epochs)",n=1,5.0/2.0,46.1,43.8,40.6,summary (mean ± SD),

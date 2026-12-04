@@ -1,0 +1,17 @@
+{
+ "selected": "phase1",
+ "phase1": {
+  "val_loss": 2.050138235092163,
+  "val_acc": 0.6666666865348816,
+  "path": "results/vgg16_originals801010_seed42_20261203_124537/ckpt_phase1.weights.h5"
+ },
+ "phase2": {
+  "val_loss": 2.379359245300293,
+  "val_acc": 0.75,
+  "path": "results/vgg16_originals801010_seed42_20261203_124537/ckpt_phase2.weights.h5"
+ },
+ "train_eval_no_aug": {
+  "loss": 0.6170530915260315,
+  "acc": 0.8148148059844971
+ }
+}

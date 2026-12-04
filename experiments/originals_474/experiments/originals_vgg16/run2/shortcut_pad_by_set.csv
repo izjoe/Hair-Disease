@@ -1,0 +1,7 @@
+set,n,mean,share_gt25,share_0
+holdout_certain,163,32.0,90.2,0.0
+holdout_uncertain,73,25.7,37.0,2.7
+robustness,1245,28.1,81.6,18.4
+test,48,26.9,70.8,16.7
+train,378,27.6,77.5,14.8
+val,48,28.4,81.2,10.4

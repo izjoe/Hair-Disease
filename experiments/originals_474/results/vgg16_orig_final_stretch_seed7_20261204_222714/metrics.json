@@ -1,0 +1,1507 @@
+{
+ "originals_test": {
+  "n": 48,
+  "n_units": 48,
+  "bootstrap": "image bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.6041666666666666,
+  "accuracy_ci95": [
+   0.4583333333333333,
+   0.7291666666666666
+  ],
+  "balanced_accuracy": 0.4025,
+  "macro_f1": 0.37271327706110313,
+  "macro_f1_ci95": [
+   0.25492016806722684,
+   0.45083354377104373
+  ],
+  "macro_over": "true classes present (10)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.16666666666666666,
+    "recall": 0.3333333333333333,
+    "f1": 0.2222222222222222,
+    "support": 3
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1
+   },
+   "Folliculitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 4
+   },
+   "Head Lice": {
+    "precision": 1.0,
+    "recall": 0.625,
+    "f1": 0.7692307692307693,
+    "support": 8
+   },
+   "Lichen Planus": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 2
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 3
+   },
+   "Psoriasis": {
+    "precision": 1.0,
+    "recall": 0.4,
+    "f1": 0.5714285714285714,
+    "support": 5
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.4375,
+    "recall": 1.0,
+    "f1": 0.6086956521739131,
+    "support": 7
+   },
+   "Telogen Effluvium": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "support": 3
+   },
+   "Tinea Capitis": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "support": 12
+   }
+  },
+  "confusion_matrix": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12
+   ]
+  ],
+  "mean_conf_correct": 0.8517313105039382,
+  "mean_conf_wrong": 0.7076837931597796,
+  "accuracy_by_source": {
+   "fitzpatrick": {
+    "n": 5,
+    "accuracy": 0.6
+   },
+   "kaggle": {
+    "n": 37,
+    "accuracy": 0.5945945945945946
+   },
+   "mendeley": {
+    "n": 6,
+    "accuracy": 0.6666666666666666
+   }
+  }
+ },
+ "originals_val": {
+  "n": 48,
+  "n_units": 48,
+  "bootstrap": "image bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.5208333333333334,
+  "accuracy_ci95": [
+   0.375,
+   0.6666666666666666
+  ],
+  "balanced_accuracy": 0.40392857142857147,
+  "macro_f1": 0.3463021618903972,
+  "macro_f1_ci95": [
+   0.22523128078817733,
+   0.4393235294117646
+  ],
+  "macro_over": "true classes present (10)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.25,
+    "recall": 1.0,
+    "f1": 0.4,
+    "support": 3
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1
+   },
+   "Folliculitis": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "support": 4
+   },
+   "Head Lice": {
+    "precision": 1.0,
+    "recall": 0.625,
+    "f1": 0.7692307692307693,
+    "support": 8
+   },
+   "Lichen Planus": {
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333,
+    "support": 2
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 3
+   },
+   "Psoriasis": {
+    "precision": 0.25,
+    "recall": 0.2,
+    "f1": 0.2222222222222222,
+    "support": 5
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.5,
+    "recall": 0.7142857142857143,
+    "f1": 0.5882352941176471,
+    "support": 7
+   },
+   "Telogen Effluvium": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 3
+   },
+   "Tinea Capitis": {
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75,
+    "support": 12
+   }
+  },
+  "confusion_matrix": [
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    9
+   ]
+  ],
+  "mean_conf_correct": 0.9101942723659715,
+  "mean_conf_wrong": 0.7727715181459863,
+  "accuracy_by_source": {
+   "fitzpatrick": {
+    "n": 5,
+    "accuracy": 0.4
+   },
+   "kaggle": {
+    "n": 37,
+    "accuracy": 0.5135135135135135
+   },
+   "mendeley": {
+    "n": 6,
+    "accuracy": 0.6666666666666666
+   }
+  }
+ },
+ "robustness_test_copies": {
+  "n": 1245,
+  "n_units": 37,
+  "bootstrap": "group (cluster) bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.3253012048192771,
+  "accuracy_ci95": [
+   0.1716552387663288,
+   0.5246820025714883
+  ],
+  "balanced_accuracy": 0.34048099964614664,
+  "macro_f1": 0.2585138089967695,
+  "macro_f1_ci95": [
+   0.12076535909874868,
+   0.32375515265237975
+  ],
+  "macro_over": "true classes present (10)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.21568627450980393,
+    "recall": 0.41353383458646614,
+    "f1": 0.28350515463917525,
+    "support": 133
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 213
+   },
+   "Folliculitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 114
+   },
+   "Head Lice": {
+    "precision": 1.0,
+    "recall": 0.5757575757575758,
+    "f1": 0.7307692307692307,
+    "support": 99
+   },
+   "Lichen Planus": {
+    "precision": 0.125,
+    "recall": 0.031914893617021274,
+    "f1": 0.05084745762711865,
+    "support": 94
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 118
+   },
+   "Psoriasis": {
+    "precision": 0.5,
+    "recall": 0.024793388429752067,
+    "f1": 0.047244094488188976,
+    "support": 121
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.19664268585131894,
+    "recall": 0.7663551401869159,
+    "f1": 0.31297709923664124,
+    "support": 107
+   },
+   "Telogen Effluvium": {
+    "precision": 0.6382978723404256,
+    "recall": 0.6060606060606061,
+    "f1": 0.6217616580310881,
+    "support": 99
+   },
+   "Tinea Capitis": {
+    "precision": 0.36989795918367346,
+    "recall": 0.9863945578231292,
+    "f1": 0.5380333951762524,
+    "support": 147
+   }
+  },
+  "confusion_matrix": [
+   [
+    55,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    29,
+    29,
+    19
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    180,
+    3,
+    29
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    66,
+    1,
+    45
+   ],
+   [
+    0,
+    0,
+    0,
+    57,
+    16,
+    0,
+    0,
+    3,
+    0,
+    23
+   ],
+   [
+    70,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    3,
+    0,
+    18
+   ],
+   [
+    116,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    3,
+    37,
+    0,
+    76
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    82,
+    0,
+    20
+   ],
+   [
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    60,
+    17
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    145
+   ]
+  ],
+  "mean_conf_correct": 0.8656444140464503,
+  "mean_conf_wrong": 0.8096277960474868
+ },
+ "holdout_certain_stretch": {
+  "n": 163,
+  "n_units": 163,
+  "bootstrap": "image bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.3128834355828221,
+  "accuracy_ci95": [
+   0.2392638036809816,
+   0.38650306748466257
+  ],
+  "balanced_accuracy": 0.26194434096976466,
+  "macro_f1": 0.20091519106073383,
+  "macro_f1_ci95": [
+   0.15164675441062295,
+   0.2507801068315085
+  ],
+  "macro_over": "true classes present (6)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.3188405797101449,
+    "recall": 0.7857142857142857,
+    "f1": 0.4536082474226804,
+    "support": 28
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Folliculitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 2
+   },
+   "Head Lice": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1
+   },
+   "Lichen Planus": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Psoriasis": {
+    "precision": 0.5588235294117647,
+    "recall": 0.2923076923076923,
+    "f1": 0.3838383838383838,
+    "support": 65
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.10344827586206896,
+    "recall": 0.375,
+    "f1": 0.16216216216216217,
+    "support": 8
+   },
+   "Telogen Effluvium": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Tinea Capitis": {
+    "precision": 0.7777777777777778,
+    "recall": 0.11864406779661017,
+    "f1": 0.20588235294117646,
+    "support": 59
+   }
+  },
+  "confusion_matrix": [
+   [
+    22,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    18,
+    1,
+    1,
+    0,
+    5,
+    0,
+    19,
+    19,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    3,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    28,
+    0,
+    0,
+    0,
+    6,
+    0,
+    8,
+    6,
+    4,
+    7
+   ]
+  ],
+  "mean_conf_correct": 0.8386232178876769,
+  "mean_conf_wrong": 0.761313315064686,
+  "accuracy_by_source": {
+   "DermNet": {
+    "n": 152,
+    "accuracy": 0.32894736842105265
+   },
+   "Roy & Protity": {
+    "n": 11,
+    "accuracy": 0.09090909090909091
+   }
+  }
+ },
+ "holdout_certain_pad_otherprep": {
+  "n": 163,
+  "n_units": 163,
+  "bootstrap": "image bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.2147239263803681,
+  "accuracy_ci95": [
+   0.15337423312883436,
+   0.27607361963190186
+  ],
+  "balanced_accuracy": 0.24857049729931088,
+  "macro_f1": 0.12180377365322208,
+  "macro_f1_ci95": [
+   0.08222990725637049,
+   0.16140110019393078
+  ],
+  "macro_over": "true classes present (6)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.22727272727272727,
+    "recall": 0.8928571428571429,
+    "f1": 0.36231884057971014,
+    "support": 28
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Folliculitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 2
+   },
+   "Head Lice": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1
+   },
+   "Lichen Planus": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Psoriasis": {
+    "precision": 1.0,
+    "recall": 0.03076923076923077,
+    "f1": 0.05970149253731343,
+    "support": 65
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.1111111111111111,
+    "recall": 0.5,
+    "f1": 0.18181818181818182,
+    "support": 8
+   },
+   "Telogen Effluvium": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Tinea Capitis": {
+    "precision": 1.0,
+    "recall": 0.06779661016949153,
+    "f1": 0.12698412698412698,
+    "support": 59
+   }
+  },
+  "confusion_matrix": [
+   [
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    33,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    28,
+    2,
+    0
+   ],
+   [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    46,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    5,
+    4
+   ]
+  ],
+  "mean_conf_correct": 0.8744970287357483,
+  "mean_conf_wrong": 0.7955340422163801,
+  "accuracy_by_source": {
+   "DermNet": {
+    "n": 152,
+    "accuracy": 0.2236842105263158
+   },
+   "Roy & Protity": {
+    "n": 11,
+    "accuracy": 0.09090909090909091
+   }
+  }
+ },
+ "holdout_uncertain_stretch": {
+  "n": 73,
+  "n_units": 73,
+  "bootstrap": "image bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.3150684931506849,
+  "accuracy_ci95": [
+   0.2054794520547945,
+   0.4246575342465753
+  ],
+  "balanced_accuracy": 0.14743589743589744,
+  "macro_f1": 0.19515151515151516,
+  "macro_f1_ci95": [
+   0.1271205699671173,
+   0.25455204216073773
+  ],
+  "macro_over": "true classes present (5)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.7037037037037037,
+    "recall": 0.48717948717948717,
+    "f1": 0.5757575757575758,
+    "support": 39
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Folliculitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 3
+   },
+   "Head Lice": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "support": 16
+   },
+   "Lichen Planus": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 10
+   },
+   "Psoriasis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 5
+   },
+   "Telogen Effluvium": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Tinea Capitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   }
+  },
+  "confusion_matrix": [
+   [
+    19,
+    1,
+    0,
+    0,
+    10,
+    0,
+    2,
+    3,
+    2,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    4,
+    1,
+    0,
+    2,
+    6,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "mean_conf_correct": 0.8310735541757175,
+  "mean_conf_wrong": 0.727093373476254,
+  "accuracy_by_source": {
+   "DermNet": {
+    "n": 22,
+    "accuracy": 0.045454545454545456
+   },
+   "Fitzpatrick": {
+    "n": 10,
+    "accuracy": 0.6
+   },
+   "Mendeley": {
+    "n": 6,
+    "accuracy": 0.0
+   },
+   "Roy & Protity": {
+    "n": 35,
+    "accuracy": 0.45714285714285713
+   }
+  }
+ },
+ "holdout_uncertain_pad_otherprep": {
+  "n": 73,
+  "n_units": 73,
+  "bootstrap": "image bootstrap, 2000 resamples, seed 42",
+  "accuracy": 0.5068493150684932,
+  "accuracy_ci95": [
+   0.3972602739726027,
+   0.6164383561643836
+  ],
+  "balanced_accuracy": 0.31647435897435894,
+  "macro_f1": 0.27338717163278564,
+  "macro_f1_ci95": [
+   0.18861463590483057,
+   0.35277943474978396
+  ],
+  "macro_over": "true classes present (5)",
+  "per_class": {
+   "Alopecia Areata": {
+    "precision": 0.7380952380952381,
+    "recall": 0.7948717948717948,
+    "f1": 0.7654320987654321,
+    "support": 39
+   },
+   "Contact Dermatitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Folliculitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 3
+   },
+   "Head Lice": {
+    "precision": 1.0,
+    "recall": 0.1875,
+    "f1": 0.3157894736842105,
+    "support": 16
+   },
+   "Lichen Planus": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Male Pattern Baldness": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 10
+   },
+   "Psoriasis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Seborrheic Dermatitis": {
+    "precision": 0.1875,
+    "recall": 0.6,
+    "f1": 0.2857142857142857,
+    "support": 5
+   },
+   "Telogen Effluvium": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "Tinea Capitis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   }
+  },
+  "confusion_matrix": [
+   [
+    31,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    2,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    3,
+    2,
+    0,
+    0,
+    7,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "mean_conf_correct": 0.7975744588704178,
+  "mean_conf_wrong": 0.7406515354332704,
+  "accuracy_by_source": {
+   "DermNet": {
+    "n": 22,
+    "accuracy": 0.18181818181818182
+   },
+   "Fitzpatrick": {
+    "n": 10,
+    "accuracy": 0.5
+   },
+   "Mendeley": {
+    "n": 6,
+    "accuracy": 0.0
+   },
+   "Roy & Protity": {
+    "n": 35,
+    "accuracy": 0.8
+   }
+  }
+ }
+}

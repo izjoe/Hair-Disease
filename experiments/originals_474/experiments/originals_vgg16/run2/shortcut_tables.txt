@@ -1,0 +1,70 @@
+== fol_share_by_variant
+set2             holdout  test
+model   input                 
+pad     pad         33.9  20.1
+        stretch     23.0   NaN
+stretch pad         23.6   NaN
+        stretch     17.1   9.0
+
+== fol_share_by_variant_seed
+set2                  holdout  test
+model   input   seed               
+pad     pad     1         9.7   8.3
+                2        34.7  14.6
+                42       57.2  37.5
+        stretch 1         5.5   NaN
+                2        40.3   NaN
+                42       23.3   NaN
+stretch pad     1        13.6   NaN
+                2        18.2   NaN
+                42       39.0   NaN
+        stretch 1        22.9   8.3
+                2         9.7   6.2
+                42       18.6  12.5
+
+== fol_rate_by_padbin
+                 mean                    size                  
+bin                 0 0-10% 10-25%  >25%    0 0-10% 10-25% >25%
+model   input                                                  
+pad     pad      13.3  26.7   34.4  31.7   30    15    183  624
+        stretch  16.7  13.3   23.6  23.2    6    15    165  522
+stretch pad       0.0   0.0   26.7  23.6    6    15    165  522
+        stretch  10.0   0.0   17.5  15.9   30    15    183  624
+
+== train_pad_by_class
+                        n  mean  share_gt25  share_0
+class                                               
+Alopecia Areata        22   3.1         9.1     90.9
+Contact Dermatitis      4  34.4       100.0      0.0
+Folliculitis           29  30.7        89.7     10.3
+Head Lice              64  29.4        84.4      6.2
+Lichen Planus          18  26.7        77.8     22.2
+Male Pattern Baldness  24  28.6        83.3     16.7
+Psoriasis              36  27.1        72.2      8.3
+Seborrheic Dermatitis  59  27.5        67.8      5.1
+Telogen Effluvium      28  30.7        89.3     10.7
+Tinea Capitis          94  30.0        87.2     12.8
+
+== train_pad_by_source
+               n  mean  share_gt25  share_0
+source                                     
+fitzpatrick   40  22.0        40.0      2.5
+kaggle       292  27.9        81.2     18.8
+mendeley      46  30.5        87.0      0.0
+
+== pad_by_set
+                      n  mean  share_gt25  share_0
+set                                               
+holdout_certain     163  32.0        90.2      0.0
+holdout_uncertain    73  25.7        37.0      2.7
+robustness         1245  28.1        81.6     18.4
+test                 48  26.9        70.8     16.7
+train               378  27.6        77.5     14.8
+val                  48  28.4        81.2     10.4
+
+== train_fol_share_by_padbin
+bin
+0         5.4
+0-10%     0.0
+10-25%    0.0
+>25%      8.9

@@ -1,0 +1,59 @@
+{
+ "SEED": 2,
+ "IMG_SIZE": [
+  224,
+  224
+ ],
+ "BATCH": 8,
+ "MIXED_PRECISION": false,
+ "USE_LEGACY_ADAM": true,
+ "PREPROCESS": "imagenet_vgg",
+ "DENSE_UNITS": 512,
+ "DROPOUT": 0.5,
+ "EPOCHS_P1": 50,
+ "LR_P1": 0.001,
+ "ES_PATIENCE_P1": 8,
+ "EPOCHS_P2": 50,
+ "LR_P2": 1e-05,
+ "FINE_TUNE_FROM_LAYER": "block5_conv1",
+ "ES_PATIENCE_P2": 8,
+ "AUG": {
+  "flip": "horizontal",
+  "rotation": 0.05,
+  "shift": 0.1,
+  "zoom": 0.1
+ },
+ "RLROP": {
+  "monitor": "val_loss",
+  "factor": 0.5,
+  "patience": 2,
+  "min_lr": 1e-07
+ },
+ "ES_MONITOR": "val_loss",
+ "RESTORE_BEST_WEIGHTS": true,
+ "CKPT_MONITOR": "val_loss",
+ "LOSS": "sparse_categorical_crossentropy",
+ "CLASS_WEIGHT": null,
+ "BASE_WEIGHTS": "imagenet",
+ "SELECTION": "lower val_loss of the phase-1 and phase-2 best checkpoints (as the old run, cell 53)",
+ "DATA_DIR": "data_merged/originals_v1/processed_224_stretch",
+ "SPLIT_COLUMN": "split_801010",
+ "CLASSES": [
+  "Alopecia Areata",
+  "Contact Dermatitis",
+  "Folliculitis",
+  "Head Lice",
+  "Lichen Planus",
+  "Male Pattern Baldness",
+  "Psoriasis",
+  "Seborrheic Dermatitis",
+  "Telogen Effluvium",
+  "Tinea Capitis"
+ ],
+ "OLD_RUN": "results/vgg16_seed42_20261107_211549",
+ "RUN_DIR": "results/vgg16_orig_long_stretch_seed2_20261203_133142",
+ "SMOKE": false,
+ "PREPROCESSING": "stretch",
+ "PHASE2_START": "best phase-1 weights (ckpt_phase1)",
+ "CHANGES_VS_RUN1": "max epochs 50+50; EarlyStopping patience 8 (both phases); phase 2 starts from best phase-1 weights; grid pad/stretch x seed 42/1/2; everything else identical"
+}

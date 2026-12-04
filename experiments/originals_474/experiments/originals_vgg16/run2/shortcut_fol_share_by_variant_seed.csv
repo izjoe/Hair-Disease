@@ -1,0 +1,13 @@
+model,input,seed,holdout,test
+pad,pad,1,9.7,8.3
+pad,pad,2,34.7,14.6
+pad,pad,42,57.2,37.5
+pad,stretch,1,5.5,
+pad,stretch,2,40.3,
+pad,stretch,42,23.3,
+stretch,pad,1,13.6,
+stretch,pad,2,18.2,
+stretch,pad,42,39.0,
+stretch,stretch,1,22.9,8.3
+stretch,stretch,2,9.7,6.2
+stretch,stretch,42,18.6,12.5

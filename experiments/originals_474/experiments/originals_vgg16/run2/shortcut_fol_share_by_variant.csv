@@ -1,0 +1,5 @@
+model,input,holdout,test
+pad,pad,33.9,20.1
+pad,stretch,23.0,
+stretch,pad,23.6,
+stretch,stretch,17.1,9.0

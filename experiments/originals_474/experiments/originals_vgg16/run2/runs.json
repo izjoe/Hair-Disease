@@ -1,0 +1,8 @@
+{
+ "pad_42": "results/vgg16_orig_long_pad_seed42_20261203_133142",
+ "pad_1": "results/vgg16_orig_long_pad_seed1_20261203_133142",
+ "pad_2": "results/vgg16_orig_long_pad_seed2_20261203_133142",
+ "stretch_42": "results/vgg16_orig_long_stretch_seed42_20261203_133142",
+ "stretch_1": "results/vgg16_orig_long_stretch_seed1_20261203_133142",
+ "stretch_2": "results/vgg16_orig_long_stretch_seed2_20261203_133142"
+}

@@ -1,0 +1,22 @@
+{
+ "selected": "phase1",
+ "phase1": {
+  "val_loss": 3.481106758117676,
+  "val_acc": 0.6458333134651184
+ },
+ "phase2": {
+  "val_loss": 4.313543796539307,
+  "val_acc": 0.6666666865348816
+ },
+ "train_eval_no_aug": {
+  "loss": 0.49582213163375854,
+  "acc": 0.8386243581771851
+ },
+ "epochs_phase1": 31,
+ "epochs_phase2": 11,
+ "best_epoch_overall": 23,
+ "train_time_min": {
+  "phase1": 2.8537503997484843,
+  "phase2": 1.1119749983151754
+ }
+}

@@ -1,0 +1,1720 @@
+set,class,source,filename,group_id,orig_w,orig_h,thumb_w,thumb_h,pad_fraction
+train,Alopecia Areata,kaggle,alopecia_areata_0809.jpg,g00000,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1194.jpg,g00001,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0756.jpg,g00002,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0862.jpg,g00003,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1019.jpg,g00004,720,472,224,147,0.34375
+train,Alopecia Areata,kaggle,alopecia_areata_0742.jpg,g00005,512,512,224,224,0.0
+test,Alopecia Areata,kaggle,alopecia_areata_0995.jpg,g00006,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0429.jpg,g00007,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1102.jpg,g00008,512,512,224,224,0.0
+test,Alopecia Areata,kaggle,alopecia_areata_0926.jpg,g00009,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0291.jpg,g00010,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0032.jpg,g00011,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1043.jpg,g00012,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1190.jpg,g00013,512,512,224,224,0.0
+val,Alopecia Areata,kaggle,alopecia_areata_1155.jpg,g00014,512,512,224,224,0.0
+val,Alopecia Areata,kaggle,alopecia_areata_0512.jpg,g00015,512,512,224,224,0.0
+test,Alopecia Areata,kaggle,alopecia_areata_0762.jpg,g00016,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0922.jpg,g00017,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0002.jpg,g00018,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0941.jpg,g00019,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0092.jpg,g00020,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0301.jpg,g00021,512,512,224,224,0.0
+val,Alopecia Areata,kaggle,alopecia_areata_0971.jpg,g00022,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0234.jpg,g00023,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1022.jpg,g00024,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_1100.jpg,g00025,720,472,224,147,0.34375
+train,Alopecia Areata,kaggle,alopecia_areata_0799.jpg,g00026,512,512,224,224,0.0
+train,Alopecia Areata,kaggle,alopecia_areata_0318.jpg,g00027,512,512,224,224,0.0
+train,Contact Dermatitis,kaggle,contact_dermatitis_0363.jpg,g00028,720,472,224,147,0.34375
+train,Contact Dermatitis,kaggle,contact_dermatitis_1173.jpg,g00029,720,472,224,147,0.34375
+train,Contact Dermatitis,kaggle,contact_dermatitis_0384.jpg,g00030,720,472,224,147,0.34375
+train,Contact Dermatitis,kaggle,contact_dermatitis_0742.jpg,g00031,720,472,224,147,0.34375
+test,Contact Dermatitis,kaggle,contact_dermatitis_0441.jpg,g00032,720,472,224,147,0.34375
+val,Contact Dermatitis,kaggle,contact_dermatitis_0214.jpg,g00034,720,472,224,147,0.34375
+test,Folliculitis,fitzpatrick,Fitz__173b7ebb29.jpg,g00035,1024,768,224,168,0.25
+train,Folliculitis,fitzpatrick,Fitz__5a138952d0.jpg,g00036,288,192,224,149,0.33482
+train,Folliculitis,fitzpatrick,Fitz__763ed484fc.jpg,g00037,293,192,224,147,0.34375
+train,Folliculitis,fitzpatrick,Fitz__7b6843e1cd.jpg,g00038,288,192,224,149,0.33482
+train,Folliculitis,fitzpatrick,Fitz__84958eb362.jpg,g00039,558,355,224,143,0.36161
+val,Folliculitis,fitzpatrick,Fitz__8eb36f6db6.jpg,g00040,288,192,224,149,0.33482
+train,Folliculitis,fitzpatrick,Fitz__a989675c02.jpg,g00041,288,192,224,149,0.33482
+train,Folliculitis,fitzpatrick,Fitz__b34f90601e.jpg,g00042,288,192,224,149,0.33482
+train,Folliculitis,fitzpatrick,Fitz__de6cf23194.jpg,g00043,288,192,224,149,0.33482
+train,Folliculitis,kaggle,folliculitis_0096.jpg,g00044,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0315.jpg,g00045,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0892.jpg,g00046,720,472,224,147,0.34375
+val,Folliculitis,kaggle,folliculitis_0900.jpg,g00047,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0735.jpg,g00048,512,512,224,224,0.0
+train,Folliculitis,kaggle,folliculitis_1077.jpg,g00049,512,512,224,224,0.0
+train,Folliculitis,kaggle,folliculitis_0768.jpg,g00050,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0890.jpg,g00051,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0457.jpg,g00052,720,472,224,147,0.34375
+test,Folliculitis,kaggle,folliculitis_0796.jpg,g00053,720,472,224,147,0.34375
+val,Folliculitis,kaggle,folliculitis_0914.jpg,g00054,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0811.jpg,g00055,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0918.jpg,g00056,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0948.jpg,g00057,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0453.jpg,g00058,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0867.jpg,g00059,720,472,224,147,0.34375
+val,Folliculitis,kaggle,folliculitis_1020.jpg,g00060,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0372.jpg,g00061,720,472,224,147,0.34375
+test,Folliculitis,kaggle,folliculitis_0434.jpg,g00062,720,472,224,147,0.34375
+test,Folliculitis,kaggle,folliculitis_0011.jpg,g00063,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0516.jpg,g00064,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_1058.jpg,g00065,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0697.jpg,g00066,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_1117.jpg,g00066,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_1083.jpg,g00067,512,512,224,224,0.0
+train,Folliculitis,kaggle,folliculitis_0952.jpg,g00068,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_1114.jpg,g00069,720,472,224,147,0.34375
+train,Folliculitis,kaggle,folliculitis_0188.jpg,g00070,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0673.jpg,g00129,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_1169.jpg,g00130,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0076.jpg,g00131,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0365.jpg,g00132,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0326.jpg,g00133,512,512,224,224,0.0
+train,Head Lice,kaggle,head_lice_0333.jpg,g00134,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0844.jpg,g00135,720,472,224,147,0.34375
+val,Head Lice,kaggle,head_lice_0763.jpg,g00136,720,472,224,147,0.34375
+test,Head Lice,kaggle,head_lice_0354.jpg,g00137,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0182.jpg,g00138,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0831.jpg,g00139,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0583.jpg,g00140,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0692.jpg,g00141,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0584.jpg,g00142,512,512,224,224,0.0
+val,Head Lice,kaggle,head_lice_1087.jpg,g00143,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_1038.jpg,g00144,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0035.jpg,g00145,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0454.jpg,g00146,512,512,224,224,0.0
+train,Head Lice,kaggle,head_lice_1138.jpg,g00147,512,512,224,224,0.0
+test,Head Lice,kaggle,head_lice_0034.jpg,g00148,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0694.jpg,g00149,720,472,224,147,0.34375
+train,Head Lice,kaggle,head_lice_0783.jpg,g00150,720,472,224,147,0.34375
+train,Head Lice,mendeley,Mendeley__0b4458ef1c.jpg,g00071,1134,869,224,172,0.23214
+train,Head Lice,mendeley,Mendeley__0c83ac41ad.jpg,g00072,1059,1134,209,224,0.06696
+val,Head Lice,mendeley,Mendeley__0ca64c64d9.jpg,g00073,1134,719,224,142,0.36607
+test,Head Lice,mendeley,Mendeley__0e8c4b0e40.jpg,g00074,1134,722,224,143,0.36161
+test,Head Lice,mendeley,Mendeley__10134f12af.jpg,g00075,478,369,224,173,0.22768
+train,Head Lice,mendeley,Mendeley__10dabfa528.jpg,g00076,1134,816,224,161,0.28125
+train,Head Lice,mendeley,Mendeley__165b43923d.jpg,g00077,771,1134,152,224,0.32143
+train,Head Lice,mendeley,Mendeley__16eff2c3f3.jpg,g00078,1134,742,224,147,0.34375
+train,Head Lice,mendeley,Mendeley__1b16e3eeb7.jpg,g00079,1134,711,224,140,0.375
+train,Head Lice,mendeley,Mendeley__2398077e28.jpg,g00080,1134,714,224,141,0.37054
+train,Head Lice,mendeley,Mendeley__23a36eb0b2.jpg,g00081,757,1134,150,224,0.33036
+train,Head Lice,mendeley,Mendeley__2470e1905a.jpg,g00082,1134,704,224,139,0.37946
+train,Head Lice,mendeley,Mendeley__2da376e771.jpg,g00083,822,1134,162,224,0.27679
+val,Head Lice,mendeley,Mendeley__2e217fd7ac.jpg,g00084,1134,1049,224,207,0.07589
+val,Head Lice,mendeley,Mendeley__2f235db3da.jpg,g00085,1062,1134,210,224,0.0625
+train,Head Lice,mendeley,Mendeley__31c833095c.jpg,g00086,812,1134,160,224,0.28571
+train,Head Lice,mendeley,Mendeley__32954119c6.jpg,g00087,1134,757,224,150,0.33036
+train,Head Lice,mendeley,Mendeley__3bd443232c.jpg,g00088,1134,735,224,145,0.35268
+train,Head Lice,mendeley,Mendeley__40f8fedea7.jpg,g00089,779,1134,154,224,0.3125
+train,Head Lice,mendeley,Mendeley__44d43d518d.jpg,g00090,845,1134,167,224,0.25446
+train,Head Lice,mendeley,Mendeley__44ee53ec45.jpg,g00091,834,1134,165,224,0.26339
+train,Head Lice,mendeley,Mendeley__467f792bfb.jpg,g00092,1134,746,224,147,0.34375
+train,Head Lice,mendeley,Mendeley__4973eab8a0.jpg,g00093,808,1134,160,224,0.28571
+train,Head Lice,mendeley,Mendeley__51b75ec655.jpg,g00094,1134,774,224,153,0.31696
+train,Head Lice,mendeley,Mendeley__532b745c65.jpg,g00095,1134,831,224,164,0.26786
+train,Head Lice,mendeley,Mendeley__5a8564174d.jpg,g00096,1134,722,224,143,0.36161
+train,Head Lice,mendeley,Mendeley__6160c36fe5.jpg,g00097,1134,830,224,164,0.26786
+train,Head Lice,mendeley,Mendeley__88033a306f.jpg,g00098,1134,710,224,140,0.375
+train,Head Lice,mendeley,Mendeley__8aa941291f.jpg,g00099,1134,718,224,142,0.36607
+train,Head Lice,mendeley,Mendeley__939d5cedcf.jpg,g00100,1134,725,224,143,0.36161
+val,Head Lice,mendeley,Mendeley__96758470af.jpg,g00101,1134,748,224,148,0.33929
+train,Head Lice,mendeley,Mendeley__96ba5c7e97.jpg,g00102,1134,932,224,184,0.17857
+val,Head Lice,mendeley,Mendeley__993a29087e.jpg,g00103,757,1134,150,224,0.33036
+train,Head Lice,mendeley,Mendeley__9e44606263.jpg,g00104,1134,775,224,153,0.31696
+test,Head Lice,mendeley,Mendeley__9ed51476b2.jpg,g00105,1134,735,224,145,0.35268
+train,Head Lice,mendeley,Mendeley__a1f2363557.jpg,g00106,1134,721,224,142,0.36607
+train,Head Lice,mendeley,Mendeley__a315d3deee.jpg,g00107,1134,751,224,148,0.33929
+train,Head Lice,mendeley,Mendeley__ab5acb9832.jpg,g00108,807,1134,159,224,0.29018
+train,Head Lice,mendeley,Mendeley__abdff02840.jpg,g00109,1134,736,224,145,0.35268
+test,Head Lice,mendeley,Mendeley__ac88966fbd.jpg,g00110,1134,676,224,134,0.40179
+train,Head Lice,mendeley,Mendeley__af95a1dc0c.jpg,g00111,1134,755,224,149,0.33482
+train,Head Lice,mendeley,Mendeley__bc048e829e.jpg,g00112,1134,820,224,162,0.27679
+train,Head Lice,mendeley,Mendeley__bfcbefd2cf.jpg,g00113,1134,703,224,139,0.37946
+train,Head Lice,mendeley,Mendeley__c3c8cce276.jpg,g00114,1134,727,224,144,0.35714
+train,Head Lice,mendeley,Mendeley__c6954570c8.jpg,g00115,1134,716,224,141,0.37054
+val,Head Lice,mendeley,Mendeley__c811d14df7.jpg,g00116,1134,822,224,162,0.27679
+train,Head Lice,mendeley,Mendeley__cb6708ed42.jpg,g00117,1134,734,224,145,0.35268
+train,Head Lice,mendeley,Mendeley__ce391fc625.jpg,g00118,1134,854,224,169,0.24554
+train,Head Lice,mendeley,Mendeley__d1fcf71bb9.jpg,g00119,1134,738,224,146,0.34821
+train,Head Lice,mendeley,Mendeley__d5a7048975.jpg,g00120,1134,757,224,150,0.33036
+train,Head Lice,mendeley,Mendeley__e8819bdd55.jpg,g00121,1134,853,224,168,0.25
+train,Head Lice,mendeley,Mendeley__ddc9ffb6fa.jpg,g00122,801,1134,158,224,0.29464
+train,Head Lice,mendeley,Mendeley__e0b1df7dc7.jpg,g00123,1134,760,224,150,0.33036
+test,Head Lice,mendeley,Mendeley__e15bd390c4.jpg,g00124,1134,688,224,136,0.39286
+test,Head Lice,mendeley,Mendeley__e77001b1be.jpg,g00125,1134,834,224,165,0.26339
+train,Head Lice,mendeley,Mendeley__f25a831a43.jpg,g00126,1134,823,224,163,0.27232
+train,Head Lice,mendeley,Mendeley__faea827455.jpg,g00127,1134,1125,224,222,0.00893
+train,Head Lice,mendeley,Mendeley__ffa0b4ae0c.jpg,g00128,799,1134,158,224,0.29464
+train,Lichen Planus,kaggle,lichen_planus_1037.jpg,g00151,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_1132.jpg,g00152,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0666.jpg,g00153,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0919.jpg,g00154,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0138.jpg,g00155,512,512,224,224,0.0
+test,Lichen Planus,kaggle,lichen_planus_1163.jpg,g00156,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0191.jpg,g00157,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0459.jpg,g00158,720,472,224,147,0.34375
+val,Lichen Planus,kaggle,lichen_planus_0046.jpg,g00159,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0099.jpg,g00160,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0542.jpg,g00161,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0991.jpg,g00162,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0498.jpg,g00163,720,472,224,147,0.34375
+test,Lichen Planus,kaggle,lichen_planus_0469.jpg,g00164,512,512,224,224,0.0
+val,Lichen Planus,kaggle,lichen_planus_0131.jpg,g00165,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0843.jpg,g00166,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0857.jpg,g00167,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0992.jpg,g00168,512,512,224,224,0.0
+train,Lichen Planus,kaggle,lichen_planus_0970.jpg,g00169,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0669.jpg,g00170,720,472,224,147,0.34375
+train,Lichen Planus,kaggle,lichen_planus_0817.jpg,g00171,512,512,224,224,0.0
+train,Lichen Planus,kaggle,lichen_planus_0827.jpg,g00172,512,512,224,224,0.0
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0083.jpg,g00173,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0694.jpg,g00174,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_1127.jpg,g00175,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0326.jpg,g00176,512,512,224,224,0.0
+test,Male Pattern Baldness,kaggle,male_pattern_baldness_0395.jpg,g00177,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_1068.jpg,g00178,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_1190.jpg,g00179,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0559.jpg,g00180,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0472.jpg,g00181,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0897.jpg,g00182,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0526.jpg,g00183,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_1184.jpg,g00184,720,472,224,147,0.34375
+test,Male Pattern Baldness,kaggle,male_pattern_baldness_1111.jpg,g00185,512,512,224,224,0.0
+val,Male Pattern Baldness,kaggle,male_pattern_baldness_0145.jpg,g00186,720,472,224,147,0.34375
+val,Male Pattern Baldness,kaggle,male_pattern_baldness_0708.jpg,g00187,720,472,224,147,0.34375
+test,Male Pattern Baldness,kaggle,male_pattern_baldness_0112.jpg,g00188,720,472,224,147,0.34375
+val,Male Pattern Baldness,kaggle,male_pattern_baldness_0593.jpg,g00189,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0424.jpg,g00190,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0633.jpg,g00191,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0945.jpg,g00192,512,512,224,224,0.0
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0637.jpg,g00193,512,512,224,224,0.0
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0353.jpg,g00194,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0761.jpg,g00195,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0858.jpg,g00196,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0583.jpg,g00197,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_1197.jpg,g00198,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0301.jpg,g00199,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0550.jpg,g00200,720,472,224,147,0.34375
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_0881.jpg,g00201,512,512,224,224,0.0
+train,Male Pattern Baldness,kaggle,male_pattern_baldness_1108.jpg,g00202,720,472,224,147,0.34375
+train,Psoriasis,fitzpatrick,Fitz__07381b153e.jpg,g00203,500,336,224,151,0.32589
+train,Psoriasis,fitzpatrick,Fitz__1c08e45c11.jpg,g00204,445,455,219,224,0.02232
+train,Psoriasis,fitzpatrick,Fitz__2409cc2bcf.jpg,g00205,413,556,166,224,0.25893
+train,Psoriasis,fitzpatrick,Fitz__5780ebf91e.jpg,g00206,467,610,171,224,0.23661
+train,Psoriasis,fitzpatrick,Fitz__5788ecf5e7.jpg,g00207,443,443,224,224,0.0
+train,Psoriasis,fitzpatrick,Fitz__594609e34b.jpg,g00208,481,464,224,216,0.03571
+val,Psoriasis,fitzpatrick,Fitz__633c0b9808.jpg,g00209,533,471,224,198,0.11607
+val,Psoriasis,fitzpatrick,Fitz__68048d8692.jpg,g00210,353,404,196,224,0.125
+train,Psoriasis,fitzpatrick,Fitz__6c753ba372.jpg,g00211,524,366,224,156,0.30357
+train,Psoriasis,fitzpatrick,Fitz__6ef13734b5.jpg,g00212,313,246,224,176,0.21429
+train,Psoriasis,fitzpatrick,Fitz__72211de957.jpg,g00213,480,378,224,176,0.21429
+test,Psoriasis,fitzpatrick,Fitz__72ef01ef78.jpg,g00214,506,450,224,199,0.11161
+train,Psoriasis,fitzpatrick,Fitz__7e1e979660.jpg,g00215,394,291,224,165,0.26339
+train,Psoriasis,fitzpatrick,Fitz__93deafd150.jpg,g00216,417,363,224,195,0.12946
+train,Psoriasis,fitzpatrick,Fitz__95ff3504d7.jpg,g00217,547,395,224,162,0.27679
+train,Psoriasis,fitzpatrick,Fitz__a39ec3b1f2.jpg,g00218,200,150,200,150,0.4021
+test,Psoriasis,fitzpatrick,Fitz__a6af09f2f2.jpg,g00219,380,298,224,176,0.21429
+train,Psoriasis,fitzpatrick,Fitz__cc348d5879.jpg,g00220,466,366,224,176,0.21429
+train,Psoriasis,kaggle,psoriasis_0867.jpg,g00221,720,472,224,147,0.34375
+val,Psoriasis,kaggle,psoriasis_0420.jpg,g00222,512,512,224,224,0.0
+train,Psoriasis,kaggle,psoriasis_0707.jpg,g00223,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0733.jpg,g00224,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0932.jpg,g00225,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0563.jpg,g00226,720,472,224,147,0.34375
+test,Psoriasis,kaggle,psoriasis_0615.jpg,g00227,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0435.jpg,g00228,720,472,224,147,0.34375
+val,Psoriasis,kaggle,psoriasis_0337.jpg,g00229,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_1065.jpg,g00230,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_1133.jpg,g00231,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0930.jpg,g00232,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0587.jpg,g00233,720,472,224,147,0.34375
+test,Psoriasis,kaggle,psoriasis_0359.jpg,g00234,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0237.jpg,g00235,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0773.jpg,g00236,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0045.jpg,g00237,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0537.jpg,g00238,512,512,224,224,0.0
+train,Psoriasis,kaggle,psoriasis_1195.jpg,g00240,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0208.jpg,g00241,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0524.jpg,g00242,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0887.jpg,g00243,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0507.jpg,g00244,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0414.jpg,g00245,720,472,224,147,0.34375
+val,Psoriasis,kaggle,psoriasis_0501.jpg,g00246,720,472,224,147,0.34375
+train,Psoriasis,kaggle,psoriasis_0880.jpg,g00247,512,512,224,224,0.0
+test,Psoriasis,kaggle,psoriasis_1162.jpg,g00248,512,512,224,224,0.0
+train,Psoriasis,kaggle,psoriasis_0970.jpg,g00249,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__0b459f372f.jpg,g00250,450,393,224,196,0.125
+val,Seborrheic Dermatitis,fitzpatrick,Fitz__0c2db62aa0.jpg,g00251,350,524,150,224,0.33036
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__1ed038769f.jpg,g00252,460,384,224,187,0.16518
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__20b3727003.jpg,g00253,393,454,194,224,0.13393
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__299fdd16db.jpg,g00254,423,435,218,224,0.02679
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__2da1a2c954.jpg,g00255,466,379,224,182,0.1875
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__2fd347d0b8.jpg,g00256,436,406,224,209,0.06696
+val,Seborrheic Dermatitis,fitzpatrick,Fitz__33d3676db0.jpg,g00257,356,266,224,167,0.25446
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__34cbc1fd3b.jpg,g00258,464,381,224,184,0.17857
+test,Seborrheic Dermatitis,fitzpatrick,Fitz__39a3cb16f3.jpg,g00259,485,365,224,169,0.24554
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__3c1a230bda.jpg,g00260,380,465,183,224,0.18304
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__63644d5ce0.jpg,g00261,650,395,224,136,0.39286
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__860772a428.jpg,g00262,454,389,224,192,0.14286
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__92184c2532.jpg,g00263,664,389,224,131,0.41518
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__9f69f108fe.jpg,g00264,456,389,224,191,0.14732
+test,Seborrheic Dermatitis,fitzpatrick,Fitz__a06607c00c.jpg,g00265,450,392,224,195,0.12946
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__af78740aed.jpg,g00266,676,720,210,224,0.0625
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__c37aeb82da.jpg,g00267,447,395,224,198,0.11607
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__d284826977.jpg,g00268,387,457,190,224,0.15179
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__dde6716178.jpg,g00269,485,364,224,168,0.25
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__ef800fcf6f.jpg,g00270,449,395,224,197,0.12054
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__efeac4e945.jpg,g00271,673,391,224,130,0.41964
+train,Seborrheic Dermatitis,fitzpatrick,Fitz__fea17cde96.jpg,g00272,485,364,224,168,0.25
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1082.jpg,g00273,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0576.jpg,g00274,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0588.jpg,g00275,720,472,224,147,0.34375
+test,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0468.jpg,g00276,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0350.jpg,g00277,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1029.jpg,g00278,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0384.jpg,g00279,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0314.jpg,g00280,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1139.jpg,g00281,720,472,224,147,0.34375
+test,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0976.jpg,g00282,720,472,224,147,0.34375
+val,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0109.jpg,g00283,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1176.jpg,g00284,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0086.jpg,g00285,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0278.jpg,g00286,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0240.jpg,g00287,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0991.jpg,g00288,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0333.jpg,g00289,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0824.jpg,g00290,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0316.jpg,g00291,720,472,224,147,0.34375
+test,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0337.jpg,g00292,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0361.jpg,g00293,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0366.jpg,g00294,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0003.jpg,g00295,720,472,224,147,0.34375
+val,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0442.jpg,g00296,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0320.jpg,g00297,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0830.jpg,g00298,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0535.jpg,g00299,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0663.jpg,g00300,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0669.jpg,g00301,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0730.jpg,g00302,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1180.jpg,g00303,720,472,224,147,0.34375
+val,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0868.jpg,g00304,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0891.jpg,g00305,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1158.jpg,g00306,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1036.jpg,g00307,512,512,224,224,0.0
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0243.jpg,g00308,512,512,224,224,0.0
+test,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0377.jpg,g00309,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0707.jpg,g00310,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0533.jpg,g00311,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0546.jpg,g00312,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0643.jpg,g00313,512,512,224,224,0.0
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0831.jpg,g00314,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0860.jpg,g00315,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0913.jpg,g00316,720,472,224,147,0.34375
+test,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1076.jpg,g00317,720,472,224,147,0.34375
+val,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0090.jpg,g00318,512,512,224,224,0.0
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0166.jpg,g00319,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0453.jpg,g00320,720,472,224,147,0.34375
+train,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0619.jpg,g00321,720,472,224,147,0.34375
+val,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1106.jpg,g00322,720,472,224,147,0.34375
+test,Telogen Effluvium,kaggle,telogen_effluvium_0701.jpg,g00323,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0785.jpg,g00324,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0189.jpg,g00325,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_1129.jpg,g00326,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_1083.jpg,g00327,512,512,224,224,0.0
+train,Telogen Effluvium,kaggle,telogen_effluvium_0776.jpg,g00328,720,472,224,147,0.34375
+test,Telogen Effluvium,kaggle,telogen_effluvium_0791.jpg,g00329,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0319.jpg,g00330,512,512,224,224,0.0
+train,Telogen Effluvium,kaggle,telogen_effluvium_0686.jpg,g00331,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0220.jpg,g00332,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_1197.jpg,g00333,720,472,224,147,0.34375
+test,Telogen Effluvium,kaggle,telogen_effluvium_0422.jpg,g00334,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_1078.jpg,g00335,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0054.jpg,g00336,720,472,224,147,0.34375
+val,Telogen Effluvium,kaggle,telogen_effluvium_0815.jpg,g00337,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0016.jpg,g00338,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0179.jpg,g00339,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0356.jpg,g00340,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0034.jpg,g00341,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0691.jpg,g00342,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0526.jpg,g00343,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0327.jpg,g00344,720,472,224,147,0.34375
+val,Telogen Effluvium,kaggle,telogen_effluvium_0502.jpg,g00345,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0268.jpg,g00346,512,512,224,224,0.0
+train,Telogen Effluvium,kaggle,telogen_effluvium_0383.jpg,g00347,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0344.jpg,g00348,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0930.jpg,g00349,720,472,224,147,0.34375
+val,Telogen Effluvium,kaggle,telogen_effluvium_0798.jpg,g00350,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0087.jpg,g00351,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0217.jpg,g00352,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_1004.jpg,g00353,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0345.jpg,g00354,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_0132.jpg,g00355,720,472,224,147,0.34375
+train,Telogen Effluvium,kaggle,telogen_effluvium_1124.jpg,g00356,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0265.jpg,g00357,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0006.jpg,g00358,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0007.jpg,g00359,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0008.jpg,g00360,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0087.jpg,g00361,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0046.jpg,g00362,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0617.jpg,g00363,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0089.jpg,g00364,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0968.jpg,g00365,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0565.jpg,g00366,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0186.jpg,g00367,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0911.jpg,g00368,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0575.jpg,g00369,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0903.jpg,g00370,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0896.jpg,g00371,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0165.jpg,g00372,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0831.jpg,g00373,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0378.jpg,g00374,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0152.jpg,g00375,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0888.jpg,g00376,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1187.jpg,g00377,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1079.jpg,g00378,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0382.jpg,g00379,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0267.jpg,g00380,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0270.jpg,g00381,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1027.jpg,g00382,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0860.jpg,g00383,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0097.jpg,g00384,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0338.jpg,g00385,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0813.jpg,g00386,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0650.jpg,g00387,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0162.jpg,g00388,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0427.jpg,g00389,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_1173.jpg,g00390,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0463.jpg,g00391,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0419.jpg,g00392,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0155.jpg,g00393,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0477.jpg,g00394,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0673.jpg,g00395,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0729.jpg,g00396,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0256.jpg,g00397,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0861.jpg,g00398,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0953.jpg,g00399,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0917.jpg,g00400,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0941.jpg,g00401,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0793.jpg,g00402,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0967.jpg,g00403,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0602.jpg,g00404,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0003.jpg,g00405,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0730.jpg,g00406,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1177.jpg,g00407,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0025.jpg,g00408,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0036.jpg,g00409,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0049.jpg,g00410,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1021.jpg,g00411,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0381.jpg,g00412,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0598.jpg,g00413,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0103.jpg,g00414,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0398.jpg,g00415,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0132.jpg,g00416,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0148.jpg,g00417,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0808.jpg,g00418,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0161.jpg,g00419,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0169.jpg,g00420,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0204.jpg,g00421,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0806.jpg,g00422,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0249.jpg,g00423,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0254.jpg,g00424,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0263.jpg,g00425,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0294.jpg,g00426,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0547.jpg,g00427,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0337.jpg,g00428,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0348.jpg,g00429,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0350.jpg,g00430,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0392.jpg,g00431,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0412.jpg,g00432,512,512,224,224,0.0
+test,Tinea Capitis,kaggle,tinea_capitis_0415.jpg,g00433,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0469.jpg,g00434,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0476.jpg,g00435,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0498.jpg,g00436,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_1150.jpg,g00437,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0561.jpg,g00438,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1172.jpg,g00439,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0599.jpg,g00440,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0608.jpg,g00441,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0614.jpg,g00442,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0198.jpg,g00443,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0637.jpg,g00444,512,512,224,224,0.0
+test,Tinea Capitis,kaggle,tinea_capitis_0690.jpg,g00445,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0714.jpg,g00446,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0737.jpg,g00447,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0744.jpg,g00448,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0812.jpg,g00449,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0820.jpg,g00450,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0849.jpg,g00451,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0873.jpg,g00452,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0883.jpg,g00453,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0964.jpg,g00454,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0986.jpg,g00455,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_1024.jpg,g00456,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1096.jpg,g00457,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1121.jpg,g00458,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1138.jpg,g00459,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_1163.jpg,g00460,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0012.jpg,g00461,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0167.jpg,g00462,720,472,224,147,0.34375
+val,Tinea Capitis,kaggle,tinea_capitis_0314.jpg,g00463,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0448.jpg,g00464,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0484.jpg,g00465,720,472,224,147,0.34375
+test,Tinea Capitis,kaggle,tinea_capitis_0519.jpg,g00466,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0540.jpg,g00467,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0558.jpg,g00468,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_0881.jpg,g00469,512,512,224,224,0.0
+train,Tinea Capitis,kaggle,tinea_capitis_0984.jpg,g00470,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1052.jpg,g00471,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1055.jpg,g00472,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1135.jpg,g00473,720,472,224,147,0.34375
+train,Tinea Capitis,kaggle,tinea_capitis_1167.jpg,g00474,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0052.jpg,g00006,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0061.jpg,g00009,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0124.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0211.jpg,g00016,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0349.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0393.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0555.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0658.jpg,g00016,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0752.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0792.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0839.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0846.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0910.jpg,g00009,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_1120.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1144.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1168.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1189.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0019.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0025.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0055.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0057.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0062.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0076.jpg,g00006,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0102.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0110.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0153.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0168.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0189.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0210.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0216.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0217.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0246.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0257.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0287.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0293.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0295.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0297.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0300.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0302.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0312.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0314.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0322.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0330.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0334.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0335.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0338.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0340.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0341.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0350.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0359.jpg,g00016,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0360.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0361.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0371.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0372.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0373.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0377.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0380.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0383.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0384.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0389.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0392.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0395.jpg,g00016,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0406.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0418.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0425.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0428.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0431.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0445.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0470.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0478.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0502.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0510.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0536.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0539.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0549.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0558.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0561.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0597.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0622.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0642.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0680.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0683.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0716.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0730.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0744.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0755.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0762.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0781.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0791.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0803.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0804.jpg,g00016,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0827.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0844.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0855.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0887.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0915.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0926.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0965.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0972.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0975.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0987.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0995.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0998.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1000.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1011.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1038.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1060.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1084.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1098.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1105.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1117.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1129.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1135.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1136.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1175.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1183.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0063.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0103.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0126.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0156.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0197.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0296.jpg,g00009,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0337.jpg,g00006,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0367.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0388.jpg,g00006,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_0414.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0682.jpg,g00016,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0740.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0834.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0856.jpg,g00009,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_0921.jpg,g00006,512,512,224,224,0.0
+robustness,Alopecia Areata,kaggle,alopecia_areata_1008.jpg,g00009,720,472,224,147,0.34375
+robustness,Alopecia Areata,kaggle,alopecia_areata_1058.jpg,g00009,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0035.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0087.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0096.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0109.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0118.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0134.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0160.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0259.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0271.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0281.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0295.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0335.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0338.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0380.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0438.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0478.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0544.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0589.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0665.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0713.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0805.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0829.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0848.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0884.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0904.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0924.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0946.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1021.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1057.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1140.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1181.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0012.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0018.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0024.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0025.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0043.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0048.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0053.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0056.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0079.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0089.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0091.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0103.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0107.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0119.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0127.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0141.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0152.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0158.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0168.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0177.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0178.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0195.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0198.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0206.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0208.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0209.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0219.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0220.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0223.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0225.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0233.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0237.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0239.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0243.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0253.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0256.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0268.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0272.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0276.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0283.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0298.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0300.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0302.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0311.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0317.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0332.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0348.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0362.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0372.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0375.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0388.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0392.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0398.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0421.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0425.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0441.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0448.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0454.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0455.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0462.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0470.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0487.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0497.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0502.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0516.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0519.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0525.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0530.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0535.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0538.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0539.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0541.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0545.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0548.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0558.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0559.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0568.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0570.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0582.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0585.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0588.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0602.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0605.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0612.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0621.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0658.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0676.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0681.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0700.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0707.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0708.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0715.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0720.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0725.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0737.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0744.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0747.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0758.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0759.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0766.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0767.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0768.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0770.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0776.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0792.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0816.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0832.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0845.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0847.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0854.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0871.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0882.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0889.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0932.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0934.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0942.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0957.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0958.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0967.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0971.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0977.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0998.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1000.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1007.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1011.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1015.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1022.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1024.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1025.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1030.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1032.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1044.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1048.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1063.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1066.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1078.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1115.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1121.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1142.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1151.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1154.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1178.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1190.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0026.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0059.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0070.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0086.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0115.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0123.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0187.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0199.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0224.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0226.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0242.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0305.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0344.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0346.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0371.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0411.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0422.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0452.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0514.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0543.jpg,g00032,512,512,224,224,0.0
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0583.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0594.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0617.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0672.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0673.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0678.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0736.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0746.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0752.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0764.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0773.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0806.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0811.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0966.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0974.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_0995.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1086.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1098.jpg,g00032,720,472,224,147,0.34375
+robustness,Contact Dermatitis,kaggle,contact_dermatitis_1134.jpg,g00032,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0095.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0223.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0272.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0278.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0296.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0308.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0319.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0343.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0346.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0353.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0413.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0441.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0454.jpg,g00063,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0532.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0620.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0630.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0636.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0661.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0684.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0738.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0774.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0805.jpg,g00063,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0871.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0874.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0909.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0926.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1001.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1032.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1038.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1057.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1092.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1104.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1123.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1168.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1182.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1187.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0011.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0056.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0083.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0087.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0152.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0179.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0251.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0268.jpg,g00063,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0309.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0329.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0339.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0356.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0363.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0375.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0385.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0411.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0434.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0437.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0447.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0495.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0506.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0509.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0521.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0526.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0580.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0596.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0608.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0644.jpg,g00053,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0646.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0647.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0720.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0729.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0750.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0756.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0796.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0809.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0847.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0855.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0861.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0931.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0943.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1000.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1008.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1009.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1033.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1052.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1095.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1107.jpg,g00063,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_1121.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1133.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1156.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1157.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1167.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1189.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0010.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0137.jpg,g00063,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0172.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0199.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0224.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0299.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0357.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0504.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0515.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0543.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0562.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0582.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0637.jpg,g00063,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0664.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0678.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0706.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0709.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0753.jpg,g00053,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0784.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0933.jpg,g00062,512,512,224,224,0.0
+robustness,Folliculitis,kaggle,folliculitis_0970.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_0981.jpg,g00062,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1174.jpg,g00063,720,472,224,147,0.34375
+robustness,Folliculitis,kaggle,folliculitis_1192.jpg,g00053,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0179.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0298.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0439.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0633.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0685.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0730.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0786.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0916.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1037.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1066.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0006.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0016.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0038.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0080.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0083.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0096.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0141.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0169.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0181.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0183.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0184.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0189.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0211.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0225.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0233.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0246.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0254.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0284.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0304.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0315.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0354.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0367.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0375.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0417.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0421.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0422.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0426.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0445.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0479.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0513.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0554.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0571.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0588.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0623.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0655.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0696.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0711.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0733.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0736.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0738.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0740.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0743.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0745.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0749.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0751.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0753.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0775.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0816.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0858.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0899.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0910.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0928.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0933.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0946.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0988.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0991.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1004.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1007.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1044.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1048.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1051.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1103.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1110.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1113.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1120.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1121.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1133.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1164.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1174.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_1180.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0017.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0034.jpg,g00148,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0072.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0074.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0117.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0119.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0121.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0123.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0224.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0420.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0537.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0630.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0652.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0654.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0691.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0747.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0881.jpg,g00137,512,512,224,224,0.0
+robustness,Head Lice,kaggle,head_lice_0909.jpg,g00137,720,472,224,147,0.34375
+robustness,Head Lice,kaggle,head_lice_0944.jpg,g00137,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0080.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0207.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0239.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0462.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0469.jpg,g00164,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0476.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0541.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0625.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0886.jpg,g00164,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_1119.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1154.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0008.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0011.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0022.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0070.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0082.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0085.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0092.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0107.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0111.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0136.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0144.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0156.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0157.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0195.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0197.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0275.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0342.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0343.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0359.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0391.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0437.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0443.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0466.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0481.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0483.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0500.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0513.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0536.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0547.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0549.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0555.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0583.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0587.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0601.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0607.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0611.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0612.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0629.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0634.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0650.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0651.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0664.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0731.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0743.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0773.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0848.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0858.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0876.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0882.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0893.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0898.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0910.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0947.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0988.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1017.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1028.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1050.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1066.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1139.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1144.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1155.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1160.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1163.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0032.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0033.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0091.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0186.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0323.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0357.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0376.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0438.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0461.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0496.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0505.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0570.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0780.jpg,g00156,512,512,224,224,0.0
+robustness,Lichen Planus,kaggle,lichen_planus_0823.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0861.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0870.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0884.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_0940.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1006.jpg,g00156,720,472,224,147,0.34375
+robustness,Lichen Planus,kaggle,lichen_planus_1084.jpg,g00156,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0031.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0134.jpg,g00185,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0280.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0308.jpg,g00188,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0471.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0775.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0815.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0818.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0840.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0927.jpg,g00188,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1111.jpg,g00185,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1179.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0012.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0017.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0023.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0053.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0063.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0099.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0112.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0113.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0127.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0136.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0142.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0147.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0149.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0206.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0208.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0209.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0216.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0226.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0227.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0252.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0258.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0261.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0295.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0299.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0310.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0313.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0328.jpg,g00188,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0334.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0337.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0361.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0382.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0395.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0419.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0444.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0459.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0484.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0485.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0495.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0503.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0544.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0546.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0570.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0582.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0587.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0596.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0602.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0611.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0619.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0665.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0671.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0682.jpg,g00185,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0685.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0723.jpg,g00185,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0745.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0753.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0759.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0762.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0765.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0773.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0776.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0786.jpg,g00188,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0790.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0809.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0810.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0812.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0826.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0853.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0855.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0863.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0882.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0890.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0892.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0916.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0918.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0940.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0958.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0966.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0971.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0977.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0982.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0998.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1000.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1006.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1010.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1019.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1029.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1056.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1064.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1086.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1091.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1094.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1099.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1102.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1113.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1123.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1153.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1172.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1174.jpg,g00188,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1176.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1183.jpg,g00185,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_1195.jpg,g00177,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0137.jpg,g00177,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0215.jpg,g00185,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0278.jpg,g00185,720,472,224,147,0.34375
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0279.jpg,g00188,512,512,224,224,0.0
+robustness,Male Pattern Baldness,kaggle,male_pattern_baldness_0496.jpg,g00185,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0064.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0137.jpg,g00227,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0148.jpg,g00234,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0212.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0252.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0339.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0598.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0615.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0649.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0765.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0833.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0855.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0879.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0936.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0937.jpg,g00234,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0949.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0958.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1096.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1138.jpg,g00248,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0017.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0018.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0050.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0061.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0068.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0077.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0093.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0106.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0149.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0179.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0198.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0218.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0233.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0243.jpg,g00248,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0257.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0271.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0301.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0327.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0346.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0353.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0356.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0359.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0369.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0401.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0410.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0443.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0456.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0460.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0481.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0483.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0498.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0502.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0516.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0517.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0528.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0531.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0540.jpg,g00248,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0541.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0566.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0577.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0583.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0591.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0597.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0599.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0620.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0621.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0627.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0640.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0643.jpg,g00234,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_0665.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0687.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0701.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0703.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0709.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0715.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0728.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0732.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0774.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0777.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0793.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0797.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0845.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0863.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0864.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0868.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0892.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0895.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0924.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0941.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0942.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0968.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0979.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0994.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1011.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1020.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1026.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1027.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1039.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1044.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1056.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1073.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1078.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1079.jpg,g00227,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_1094.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1101.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1109.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1122.jpg,g00234,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_1149.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1162.jpg,g00248,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_1167.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1174.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1181.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1187.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0120.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0142.jpg,g00234,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0238.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0441.jpg,g00227,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0457.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0790.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_0808.jpg,g00248,720,472,224,147,0.34375
+robustness,Psoriasis,kaggle,psoriasis_1014.jpg,g00248,512,512,224,224,0.0
+robustness,Psoriasis,kaggle,psoriasis_1147.jpg,g00227,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0026.jpg,g00276,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0067.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0107.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0126.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0149.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0222.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0337.jpg,g00292,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0402.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0526.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0555.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0631.jpg,g00276,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0696.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0710.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0779.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0845.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0875.jpg,g00276,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0888.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0925.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0976.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1003.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1146.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1156.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1157.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1190.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1194.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0023.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0030.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0036.jpg,g00282,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0039.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0043.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0052.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0074.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0097.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0105.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0114.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0143.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0152.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0159.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0175.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0176.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0276.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0295.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0301.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0377.jpg,g00309,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0434.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0444.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0467.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0468.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0509.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0543.jpg,g00282,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0572.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0575.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0586.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0625.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0626.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0634.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0648.jpg,g00276,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0652.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0674.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0733.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0739.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0750.jpg,g00282,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0773.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0795.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0832.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0853.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0856.jpg,g00282,512,512,224,224,0.0
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0869.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0897.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0900.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0916.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0929.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0965.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0971.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0980.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0983.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0987.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1002.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1071.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1076.jpg,g00317,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1089.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1114.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1175.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1189.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0189.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0225.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0228.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0352.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0416.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0417.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0424.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0435.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0486.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0504.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0574.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0583.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0592.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0599.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0698.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0759.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0808.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0816.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_0844.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1009.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1073.jpg,g00276,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1078.jpg,g00282,720,472,224,147,0.34375
+robustness,Seborrheic Dermatitis,kaggle,seborrheic_dermatitis_1186.jpg,g00282,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0001.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0051.jpg,g00329,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0082.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0188.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0516.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0585.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0623.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0826.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0940.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0957.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1059.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1152.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1165.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0005.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0009.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0030.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0041.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0083.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0085.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0120.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0131.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0136.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0153.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0172.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0194.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0230.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0262.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0265.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0273.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0278.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0280.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0289.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0352.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0390.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0405.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0422.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0423.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0428.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0432.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0475.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0508.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0509.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0515.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0557.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0578.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0593.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0596.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0607.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0620.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0652.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0666.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0671.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0675.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0677.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0689.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0698.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0701.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0707.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0716.jpg,g00323,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0717.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0720.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0754.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0769.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0786.jpg,g00334,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0791.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0792.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0841.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0883.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0886.jpg,g00334,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0897.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0916.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0934.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0970.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0982.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1018.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1035.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1039.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1066.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1067.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1071.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1089.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1095.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1107.jpg,g00334,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1109.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1114.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1151.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1166.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1179.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1199.jpg,g00323,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0014.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0257.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0644.jpg,g00329,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0713.jpg,g00323,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0715.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0796.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0856.jpg,g00329,512,512,224,224,0.0
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_0984.jpg,g00329,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1009.jpg,g00334,720,472,224,147,0.34375
+robustness,Telogen Effluvium,kaggle,telogen_effluvium_1093.jpg,g00323,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0065.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0074.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0105.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0146.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0168.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0243.jpg,g00376,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0273.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0345.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0494.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0513.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0593.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0743.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0747.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0857.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0967.jpg,g00403,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0987.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1004.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1009.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1031.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1069.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1108.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1125.jpg,g00387,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_1134.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1140.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1161.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1181.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0022.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0024.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0050.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0061.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0090.jpg,g00376,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0092.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0101.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0127.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0128.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0132.jpg,g00416,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0136.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0186.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0197.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0208.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0213.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0244.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0245.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0305.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0356.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0360.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0362.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0364.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0368.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0393.jpg,g00367,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0415.jpg,g00433,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0420.jpg,g00387,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0432.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0454.jpg,g00376,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0456.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0460.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0487.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0495.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0508.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0520.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0526.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0563.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0586.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0596.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0610.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0641.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0644.jpg,g00368,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0650.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0655.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0658.jpg,g00403,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0659.jpg,g00387,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0674.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0679.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0684.jpg,g00376,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0690.jpg,g00445,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0701.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0702.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0711.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0718.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0721.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0734.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0736.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0737.jpg,g00447,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0738.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0748.jpg,g00387,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0751.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0766.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0792.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0804.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0815.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0822.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0823.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0865.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0870.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0877.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0883.jpg,g00453,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0888.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0892.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0905.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0906.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0911.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0942.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0943.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0944.jpg,g00367,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0947.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0966.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0969.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0994.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0997.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1003.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1012.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1022.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1024.jpg,g00456,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1029.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1036.jpg,g00367,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_1070.jpg,g00416,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_1076.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1104.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1114.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1124.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1132.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1175.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1189.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0027.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0091.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0122.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0220.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0233.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0238.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0289.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0298.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0299.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0318.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0325.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0390.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0455.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0519.jpg,g00466,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0554.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0657.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0712.jpg,g00376,512,512,224,224,0.0
+robustness,Tinea Capitis,kaggle,tinea_capitis_0752.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0838.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0939.jpg,g00387,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_0996.jpg,g00368,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1038.jpg,g00376,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1061.jpg,g00367,720,472,224,147,0.34375
+robustness,Tinea Capitis,kaggle,tinea_capitis_1117.jpg,g00376,720,472,224,147,0.34375
