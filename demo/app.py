@@ -160,7 +160,14 @@ def build_demo(checkpoint_dir):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--checkpoints", type=Path, required=True)
+    parser.add_argument(
+        "--checkpoints", type=Path, default=Path(__file__).resolve().parent / "checkpoints"
+    )
     parser.add_argument("--share", action="store_true", help="Create a temporary public Gradio URL")
     args = parser.parse_args()
+    if not any(
+        (args.checkpoints / slug / "checkpoint.pt").is_file()
+        for *_, slug in ARCHITECTURES.values()
+    ):
+        parser.error(f"No trained checkpoints found in {args.checkpoints}")
     build_demo(args.checkpoints).launch(share=args.share)
