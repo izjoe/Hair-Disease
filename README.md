@@ -2,21 +2,26 @@
 
 Demo Gradio phân loại ảnh da đầu từ bộ Hair Diseases. Tải ảnh lên, chọn mô hình và bấm **Phân tích ảnh** để xem ba lớp dự đoán cao nhất và vùng nổi bật của Grad-CAM. Khung nét vàng bao quanh vùng Grad-CAM mạnh nhất và biểu thị đóng góp vào dự đoán cấp ảnh.
 
+## Cấu trúc
+
+- `train-model/` chứa notebook Kaggle huấn luyện và đánh giá ba mô hình.
+- `demo/` chứa ứng dụng Gradio và các thư viện để chạy inference.
+
 ## Chạy demo tương tác
 
 1. Tải thư mục output `hair-diseases-comparison` từ [notebook Kaggle](https://www.kaggle.com/code/bchaunguyn/hair-diseases/edit). Demo đọc các tệp `resnet50/checkpoint.pt`, `densenet169/checkpoint.pt` và `inception_v3/checkpoint.pt`. Có thể chỉ tải ResNet50 để thử trước.
 2. Trong thư mục repo, chạy:
 
 ```sh
-python -m pip install -r requirements.txt
-python app.py --checkpoints /duong/dan/hair-diseases-comparison
+python -m pip install -r demo/requirements.txt
+python demo/app.py --checkpoints /duong/dan/hair-diseases-comparison
 ```
 
 3. Mở URL Gradio được in ra và tải một ảnh từ tập test lên. Ảnh tự được chuẩn hóa, resize và crop theo cấu hình huấn luyện.
 
 ## Huấn luyện
 
-[Notebook huấn luyện](training/hair-diseases.ipynb) dùng [Hair Diseases phiên bản 1](https://www.kaggle.com/datasets/ngcnguynlnh/hair-diseases/data) với 378 ảnh train, 48 validation và 48 test. Chạy các ô theo thứ tự xử lý dữ liệu, Inception V3, DenseNet169, ResNet50 và bảng so sánh. Checkpoint được chọn bằng macro-F1 validation.
+[Notebook huấn luyện](train-model/hair-diseases.ipynb) dùng [Hair Diseases phiên bản 1](https://www.kaggle.com/datasets/ngcnguynlnh/hair-diseases/data) với 378 ảnh train, 48 validation và 48 test. Chạy các ô theo thứ tự xử lý dữ liệu, Inception V3, DenseNet169, ResNet50 và bảng so sánh. Checkpoint được chọn bằng macro-F1 validation.
 
 | Mô hình | Macro-F1 validation | Accuracy test | Macro-F1 test |
 | --- | ---: | ---: | ---: |

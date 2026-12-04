@@ -126,5 +126,6 @@ def build_demo(checkpoint_dir):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--checkpoints", type=Path, required=True)
+    parser.add_argument("--share", action="store_true", help="Create a temporary public Gradio URL")
     args = parser.parse_args()
-    build_demo(args.checkpoints).launch()
+    build_demo(args.checkpoints).launch(share=args.share)
