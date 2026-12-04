@@ -50,6 +50,8 @@ app["build_demo"](checkpoints).launch(share=True, inline=False)
 | Inception V3 | 0.597857 | 0.666667 | 0.514034 |
 | DenseNet169 | 0.571282 | 0.708333 | 0.584778 |
 | ResNet50 | 0.644050 | 0.687500 | 0.597525 |
+| EfficientNet-B2 | 0.606303 | 0.708333 | 0.605093 |
+| ResNet152 | 0.684779 | 0.770833 | 0.651895 |
 
 Tham khảo Scalp Checker của [Ha, Go và Choi](https://doi.org/10.3390/app14051734). Tập dữ liệu hiện tại có nhãn cấp ảnh. Độ chính xác của khung Grad-CAM cần được đánh giá riêng trên ảnh gán nhãn vị trí tổn thương.
 
@@ -61,3 +63,5 @@ EfficientNet-B2 là ứng viên gọn hơn trong họ EfficientNet đã được
 - [Nghiên cứu ResNet152 cho bệnh tóc và da đầu](https://doi.org/10.6025/jdim/2025/23/2/99-111)
 
 Đánh giá ngoài cần ảnh da đầu có nhãn đối chiếu và loại trừ ảnh hoặc ca đã xuất hiện trong bộ 474 ảnh. SCIN có thể dùng để sàng lọc ca phù hợp, sau khi đối chiếu vị trí da đầu và nhãn từng ca.
+
+Metadata SCIN có 737 ca đánh dấu đầu/cổ. Theo nhãn có trọng số cao nhất, có 23 ca Folliculitis, 22 ca Psoriasis và 8 ca Seborrheic Dermatitis trong nhóm này. Đây là số ca sàng lọc, chưa xác nhận vị trí da đầu hoặc nhãn chuẩn của từng ảnh.
