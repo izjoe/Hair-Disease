@@ -1,0 +1,27 @@
+# Hair Disease
+
+Demo Gradio phân loại ảnh da đầu từ bộ Hair Diseases. Tải ảnh lên, chọn mô hình và bấm **Phân tích ảnh** để xem ba lớp dự đoán cao nhất và vùng nổi bật của Grad-CAM. Khung nét vàng bao quanh vùng Grad-CAM mạnh nhất và biểu thị đóng góp vào dự đoán cấp ảnh.
+
+## Chạy demo tương tác
+
+1. Tải thư mục output `hair-diseases-comparison` từ [notebook Kaggle](https://www.kaggle.com/code/bchaunguyn/hair-diseases/edit). Demo đọc các tệp `resnet50/checkpoint.pt`, `densenet169/checkpoint.pt` và `inception_v3/checkpoint.pt`. Có thể chỉ tải ResNet50 để thử trước.
+2. Trong thư mục repo, chạy:
+
+```sh
+python -m pip install -r requirements.txt
+python app.py --checkpoints /duong/dan/hair-diseases-comparison
+```
+
+3. Mở URL Gradio được in ra và tải một ảnh từ tập test lên. Ảnh tự được chuẩn hóa, resize và crop theo cấu hình huấn luyện.
+
+## Huấn luyện
+
+[Notebook huấn luyện](training/hair-diseases.ipynb) dùng [Hair Diseases phiên bản 1](https://www.kaggle.com/datasets/ngcnguynlnh/hair-diseases/data) với 378 ảnh train, 48 validation và 48 test. Chạy các ô theo thứ tự xử lý dữ liệu, Inception V3, DenseNet169, ResNet50 và bảng so sánh. Checkpoint được chọn bằng macro-F1 validation.
+
+| Mô hình | Macro-F1 validation | Accuracy test | Macro-F1 test |
+| --- | ---: | ---: | ---: |
+| Inception V3 | 0.597857 | 0.666667 | 0.514034 |
+| DenseNet169 | 0.571282 | 0.708333 | 0.584778 |
+| ResNet50 | 0.644050 | 0.687500 | 0.597525 |
+
+Tham khảo Scalp Checker của [Ha, Go và Choi](https://doi.org/10.3390/app14051734). Tập dữ liệu hiện tại có nhãn cấp ảnh. Độ chính xác của khung Grad-CAM cần được đánh giá riêng trên ảnh gán nhãn vị trí tổn thương.
