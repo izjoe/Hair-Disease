@@ -19,6 +19,28 @@ python demo/app.py --checkpoints /duong/dan/hair-diseases-comparison
 
 3. Mở URL Gradio được in ra và tải một ảnh từ tập test lên. Ảnh tự được chuẩn hóa, resize và crop theo cấu hình huấn luyện.
 
+## Mở demo trực tuyến từ Kaggle
+
+Trong phiên Kaggle vừa huấn luyện xong, chạy ô sau. Đường dẫn HTTPS Gradio xuất hiện khi ứng dụng khởi động và hoạt động trong thời gian phiên Kaggle còn chạy.
+
+```python
+%pip install -q "gradio>=5,<7"
+
+from pathlib import Path
+from urllib.request import urlretrieve
+import runpy
+
+demo_path = Path("/tmp/hair_disease_demo.py")
+urlretrieve(
+    "https://raw.githubusercontent.com/izjoe/Hair-Disease/main/demo/app.py",
+    demo_path,
+)
+app = runpy.run_path(str(demo_path))
+checkpoints = Path("/kaggle/working/hair-diseases-comparison")
+assert (checkpoints / "resnet50" / "checkpoint.pt").is_file(), "Hãy chạy ô huấn luyện ResNet50 trước."
+app["build_demo"](checkpoints).launch(share=True, inline=False)
+```
+
 ## Huấn luyện
 
 [Notebook huấn luyện](train-model/hair-diseases.ipynb) dùng [Hair Diseases phiên bản 1](https://www.kaggle.com/datasets/ngcnguynlnh/hair-diseases/data) với 378 ảnh train, 48 validation và 48 test. Chạy các ô theo thứ tự xử lý dữ liệu, Inception V3, DenseNet169, ResNet50 và bảng so sánh. Checkpoint được chọn bằng macro-F1 validation.
