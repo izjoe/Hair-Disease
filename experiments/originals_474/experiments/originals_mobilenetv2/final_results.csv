@@ -1,0 +1,10 @@
+Model,Preprocessing,Seed,Epochs (p1/p2),Macro-F1 validation,Accuracy test (95% CI),Macro-F1 test (95% CI),row_type,run
+MobileNetV2,stretch,42,17/13,50.0,64.6 (50.0–77.1),50.6 (34.3–59.4),run,mobilenetv2_orig_stretch_seed42_20261204_230921
+MobileNetV2,stretch,1,23/9,52.5,81.2 (68.8–91.7),70.8 (50.5–80.0),run,mobilenetv2_orig_stretch_seed1_20261204_230921
+MobileNetV2,stretch,2,20/16,49.9,72.9 (60.4–83.3),62.6 (42.0–73.1),run,mobilenetv2_orig_stretch_seed2_20261204_230921
+MobileNetV2,stretch,3,17/10,53.5,66.7 (52.1–79.2),58.6 (37.8–69.5),run,mobilenetv2_orig_stretch_seed3_20261204_230921
+MobileNetV2,stretch,4,27/12,54.7,79.2 (66.7–89.6),68.7 (49.5–79.5),run,mobilenetv2_orig_stretch_seed4_20261204_230921
+MobileNetV2,stretch,5,19/17,53.3,77.1 (64.6–87.5),69.2 (48.6–77.9),run,mobilenetv2_orig_stretch_seed5_20261204_230921
+MobileNetV2,stretch,6,26/21,45.3,72.9 (60.4–83.3),61.2 (40.5–72.0),run,mobilenetv2_orig_stretch_seed6_20261204_230921
+MobileNetV2,stretch,7,27/9,56.7,64.6 (50.0–79.2),53.3 (36.3–62.7),run,mobilenetv2_orig_stretch_seed7_20261204_230921
+MobileNetV2,"stretch, 8 seeds (42, 1, 2, 3, 4, 5, 6, 7)",n=8,22.0/13.4,52.0 ± 3.5,72.4 ± 6.6,61.9 ± 7.5,summary (mean ± SD),
