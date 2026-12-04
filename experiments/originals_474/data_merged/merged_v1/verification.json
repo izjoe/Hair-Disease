@@ -1,0 +1,152 @@
+{
+ "passed": true,
+ "failed": [],
+ "checks": {
+  "A1 unique paths": {
+   "ok": true,
+   "detail": {
+    "rows": 11498
+   }
+  },
+  "A2 split/fold values": {
+   "ok": true,
+   "detail": {
+    "trainval|4": 1909,
+    "trainval|3": 1958,
+    "trainval|0": 1972,
+    "test|-1": 1715,
+    "trainval|1": 2038,
+    "trainval|2": 1906
+   }
+  },
+  "A3 each group in one split/fold": {
+   "ok": true,
+   "detail": {
+    "groups": 473,
+    "bad": []
+   }
+  },
+  "A4 counts equal split_stats.json": {
+   "ok": true,
+   "detail": {
+    "manifest": {
+     "trainval": 9783,
+     "test": 1715
+    }
+   }
+  },
+  "A5 single class per group": {
+   "ok": true,
+   "detail": {}
+  },
+  "B1 strict duplicates across test/trainval = 0": {
+   "ok": true,
+   "detail": {
+    "strict_pairs_checked": 93624,
+    "cross_split": 0,
+    "examples": []
+   }
+  },
+  "B2 strict duplicates across folds = 0": {
+   "ok": true,
+   "detail": {
+    "cross_fold": 0,
+    "examples": []
+   }
+  },
+  "B3 identical md5 across splits = 0": {
+   "ok": true,
+   "detail": {
+    "cross_split_md5": [],
+    "md5_values_shared_within_manifest": 0
+   }
+  },
+  "B4 info: non-strict cross-split pairs with pHash d<=4": {
+   "count": 104,
+   "examples": [
+    [
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0012.jpg",
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0653.jpg",
+     "4",
+     "0.6207"
+    ],
+    [
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0047.jpg",
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0281.jpg",
+     "4",
+     "0.6744"
+    ],
+    [
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0047.jpg",
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0625.jpg",
+     "4",
+     "0.6489"
+    ],
+    [
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0053.jpg",
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0281.jpg",
+     "4",
+     "0.6676"
+    ],
+    [
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0071.jpg",
+     "data_processed/dataset_224_v3/train/Male Pattern Baldness/male_pattern_baldness_0281.jpg",
+     "4",
+     "0.6051"
+    ]
+   ]
+  },
+  "B5 info: verified non-duplicate candidate pairs across splits": {
+   "count": 10177,
+   "max_inliers": 8
+  },
+  "C1 no label-conflict image in manifest": {
+   "ok": true,
+   "detail": {
+    "conflict_images": 304
+   }
+  },
+  "C2 no holdout image in manifest": {
+   "ok": true,
+   "detail": {
+    "holdout": 236,
+    "by_role": {
+     "external_holdout_unlicensed": 163,
+     "external_holdout_uncertain": 73
+    }
+   }
+  },
+  "C3 merged sources only kaggle/fitzpatrick/mendeley": {
+   "ok": true,
+   "detail": {
+    "kaggle": 11389,
+    "fitzpatrick": 50,
+    "mendeley": 59
+   }
+  },
+  "D1 files exist, md5 ok, 224x224 RGB": {
+   "ok": true,
+   "detail": {
+    "checked": 11498,
+    "bad": []
+   }
+  },
+  "D2 symlink tree == manifest": {
+   "ok": true,
+   "detail": {
+    "tree": 11498,
+    "manifest": 11498
+   }
+  },
+  "E1 holdout files exist": {
+   "ok": true,
+   "detail": {
+    "n": 236
+   }
+  },
+  "E2 info: holdout images byte-identical to a merged image": {
+   "count": 0,
+   "examples": []
+  }
+ }
+}

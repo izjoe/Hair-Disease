@@ -1,0 +1,281 @@
+{
+ "seed": 42,
+ "test_frac_target": 0.15,
+ "n_images": 11498,
+ "n_groups": 473,
+ "n_holdout": 236,
+ "images_per_split": {
+  "test": 1715,
+  "trainval": 9783
+ },
+ "groups_per_split": {
+  "trainval": 427,
+  "test": 46
+ },
+ "images_per_fold": {
+  "-1": 1715,
+  "0": 1972,
+  "1": 2038,
+  "2": 1906,
+  "3": 1958,
+  "4": 1909
+ },
+ "groups_per_fold": {
+  "0": 98,
+  "1": 64,
+  "2": 93,
+  "3": 92,
+  "4": 80
+ },
+ "class_split": {
+  "Alopecia Areata": {
+   "trainval": 1014,
+   "test": 179
+  },
+  "Contact Dermatitis": {
+   "trainval": 835,
+   "test": 136
+  },
+  "Folliculitis": {
+   "trainval": 1020,
+   "test": 180
+  },
+  "Head Lice": {
+   "trainval": 1065,
+   "test": 188
+  },
+  "Lichen Planus": {
+   "trainval": 1015,
+   "test": 179
+  },
+  "Male Pattern Baldness": {
+   "trainval": 942,
+   "test": 166
+  },
+  "Psoriasis": {
+   "trainval": 964,
+   "test": 170
+  },
+  "Seborrheic Dermatitis": {
+   "trainval": 937,
+   "test": 165
+  },
+  "Telogen Effluvium": {
+   "trainval": 972,
+   "test": 172
+  },
+  "Tinea Capitis": {
+   "trainval": 1019,
+   "test": 180
+  }
+ },
+ "class_fold": {
+  "Alopecia Areata": [
+   180,
+   218,
+   218,
+   217,
+   181
+  ],
+  "Contact Dermatitis": [
+   226,
+   213,
+   136,
+   134,
+   126
+  ],
+  "Folliculitis": [
+   204,
+   211,
+   210,
+   211,
+   184
+  ],
+  "Head Lice": [
+   204,
+   228,
+   203,
+   203,
+   227
+  ],
+  "Lichen Planus": [
+   190,
+   190,
+   189,
+   222,
+   224
+  ],
+  "Male Pattern Baldness": [
+   191,
+   188,
+   188,
+   188,
+   187
+  ],
+  "Psoriasis": [
+   193,
+   193,
+   193,
+   193,
+   192
+  ],
+  "Seborrheic Dermatitis": [
+   182,
+   212,
+   181,
+   181,
+   181
+  ],
+  "Telogen Effluvium": [
+   198,
+   181,
+   184,
+   205,
+   204
+  ],
+  "Tinea Capitis": [
+   204,
+   204,
+   204,
+   204,
+   203
+  ]
+ },
+ "class_groups": {
+  "Alopecia Areata": {
+   "test_images": 179,
+   "test_groups": 4,
+   "trainval_groups": 24,
+   "groups_per_fold": [
+    4,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  "Contact Dermatitis": {
+   "test_images": 136,
+   "test_groups": 1,
+   "trainval_groups": 5,
+   "groups_per_fold": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "Folliculitis": {
+   "test_images": 180,
+   "test_groups": 5,
+   "trainval_groups": 31,
+   "groups_per_fold": [
+    4,
+    5,
+    5,
+    5,
+    12
+   ]
+  },
+  "Head Lice": {
+   "test_images": 188,
+   "test_groups": 10,
+   "trainval_groups": 70,
+   "groups_per_fold": [
+    20,
+    3,
+    22,
+    22,
+    3
+   ]
+  },
+  "Lichen Planus": {
+   "test_images": 179,
+   "test_groups": 2,
+   "trainval_groups": 20,
+   "groups_per_fold": [
+    5,
+    5,
+    4,
+    3,
+    3
+   ]
+  },
+  "Male Pattern Baldness": {
+   "test_images": 166,
+   "test_groups": 4,
+   "trainval_groups": 26,
+   "groups_per_fold": [
+    6,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  "Psoriasis": {
+   "test_images": 170,
+   "test_groups": 7,
+   "trainval_groups": 39,
+   "groups_per_fold": [
+    14,
+    6,
+    6,
+    7,
+    6
+   ]
+  },
+  "Seborrheic Dermatitis": {
+   "test_images": 165,
+   "test_groups": 6,
+   "trainval_groups": 67,
+   "groups_per_fold": [
+    17,
+    4,
+    15,
+    15,
+    16
+   ]
+  },
+  "Telogen Effluvium": {
+   "test_images": 172,
+   "test_groups": 3,
+   "trainval_groups": 31,
+   "groups_per_fold": [
+    6,
+    7,
+    6,
+    6,
+    6
+   ]
+  },
+  "Tinea Capitis": {
+   "test_images": 180,
+   "test_groups": 4,
+   "trainval_groups": 114,
+   "groups_per_fold": [
+    21,
+    23,
+    24,
+    23,
+    23
+   ]
+  }
+ },
+ "note_evaluation": "Images within a group are near-copies of one photograph, so test images are not independent. Report test accuracy with group-level (cluster) bootstrap 95% CIs: resample test groups with replacement.",
+ "source_split": {
+  "fitzpatrick": {
+   "trainval": 43,
+   "test": 7
+  },
+  "kaggle": {
+   "trainval": 9690,
+   "test": 1699
+  },
+  "mendeley": {
+   "trainval": 50,
+   "test": 9
+  }
+ }
+}

@@ -5,3 +5,31 @@ checkpoints/
 *.pt
 *.pth
 .DS_Store
+
+# Model weights and arrays (never commit)
+*.h5
+*.keras
+*.npz
+*.npy
+*.zip
+
+# experiments/originals_474: datasets, images, raw sources and run-time files stay local
+experiments/originals_474/data_merged/originals_v1/processed_224*/
+experiments/originals_474/data_merged/originals_v1/_work/
+experiments/originals_474/data_merged/originals_v1/review/
+experiments/originals_474/data_merged/external_224/
+experiments/originals_474/data_merged/_work/
+experiments/originals_474/data_merged/share/
+experiments/originals_474/data_merged/merged_v1/tree/
+experiments/originals_474/data_kaggle/
+experiments/originals_474/data_external/
+experiments/originals_474/data_processed/
+experiments/originals_474/sources/
+experiments/originals_474/**/*.jpg
+experiments/originals_474/**/*.jpeg
+experiments/originals_474/**/*.webp
+experiments/originals_474/**/*.heic
+experiments/originals_474/**/*.log
+experiments/originals_474/**/steps/
+experiments/originals_474/**/DONE
+experiments/originals_474/**/train_state.json
